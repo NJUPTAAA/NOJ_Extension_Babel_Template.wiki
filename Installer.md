@@ -1,0 +1,1 @@
+An `Installer` is a provider, giving Babel the ability to install your extension, without providing this your extension could only be manually installed and that could cause severe trouble.
