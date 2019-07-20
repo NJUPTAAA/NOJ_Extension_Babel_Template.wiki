@@ -1,0 +1,1 @@
+babel.json is the description file of an extension.
