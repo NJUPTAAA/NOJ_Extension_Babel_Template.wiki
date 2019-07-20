@@ -1,0 +1,1 @@
+A `Judger` is a provider, giving Babel the ability to judge the verdict of a submission which is already handled to a remote judge.
